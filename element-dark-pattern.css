@@ -1,0 +1,107 @@
+/* ============================================
+   Element Dark Theme — Subtle Dot Pattern
+   ============================================
+   Тёмная тема с ненавязчивым точечным паттерном.
+   Установка: см. инструкцию в README.
+   ============================================ */
+
+/* ---------- Общий фон приложения ---------- */
+.mx_MatrixChat {
+    background-color: #13131f !important;
+}
+
+/* ---------- Левая панель (список комнат) ---------- */
+.mx_LeftPanel,
+.mx_LeftPanel_outerWrapper {
+    background-color: #16162a !important;
+    background-image:
+        radial-gradient(circle, rgba(255,255,255,0.03) 1px, transparent 1px) !important;
+    background-size: 24px 24px !important;
+}
+
+/* Текст в списке комнат */
+.mx_RoomTile .mx_RoomTile_title {
+    color: #d0d0e0 !important;
+}
+
+.mx_RoomTile:hover {
+    background-color: rgba(124, 92, 191, 0.12) !important;
+}
+
+.mx_RoomTile_selected,
+.mx_RoomTile_selected:hover {
+    background-color: rgba(124, 92, 191, 0.2) !important;
+}
+
+/* ---------- Таймлайн (область сообщений) ---------- */
+.mx_RoomView,
+.mx_RoomView_body,
+.mx_MainSplit > .mx_RoomView {
+    background-color: #1a1a30 !important;
+    background-image:
+        radial-gradient(circle, rgba(255,255,255,0.025) 1px, transparent 1px) !important;
+    background-size: 20px 20px !important;
+}
+
+/* ---------- Бабблы сообщений ---------- */
+.mx_EventTile {
+    background-color: transparent !important;
+}
+
+.mx_EventTile:hover {
+    background-color: rgba(255,255,255,0.03) !important;
+}
+
+/* ---------- Поле ввода ---------- */
+.mx_MessageComposer,
+.mx_MessageComposer_wrapper {
+    background-color: #1e1e38 !important;
+    border-top: 1px solid rgba(255,255,255,0.06) !important;
+}
+
+.mx_BasicMessageComposer .mx_BasicMessageComposer_input {
+    color: #e0e0ee !important;
+}
+
+/* ---------- Заголовок комнаты ---------- */
+.mx_RoomHeader {
+    background-color: #1a1a30 !important;
+    border-bottom: 1px solid rgba(255,255,255,0.06) !important;
+}
+
+/* ---------- Правая панель (инфо о комнате) ---------- */
+.mx_RightPanel,
+.mx_RightPanel_body {
+    background-color: #16162a !important;
+}
+
+/* ---------- Диалоговые окна ---------- */
+.mx_Dialog {
+    background-color: #1e1e38 !important;
+    color: #d0d0e0 !important;
+}
+
+/* ---------- Скроллбар ---------- */
+::-webkit-scrollbar {
+    width: 6px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background: rgba(124, 92, 191, 0.3);
+    border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(124, 92, 191, 0.5);
+}
+
+/* ---------- Акцентный цвет (ссылки, кнопки) ---------- */
+a, .mx_AccessibleButton_kind_link {
+    color: #9b7fd4 !important;
+}
+
+/* ---------- Разделители ---------- */
+.mx_RoomView_myReadMarker_container hr {
+    border-color: #7c5cbf !important;
+}

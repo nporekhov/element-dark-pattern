@@ -1,0 +1,26 @@
+{
+    "settingDefaults": {
+        "custom_themes": [
+            {
+                "name": "Dark Pattern",
+                "is_dark": true,
+                "colors": {
+                    "accent-color": "#7c5cbf",
+                    "primary-color": "#7c5cbf",
+                    "warning-color": "#e85d75",
+                    "sidebar-color": "#16162a",
+                    "roomlist-background-color": "#16162a",
+                    "roomlist-text-color": "#d0d0e0",
+                    "roomlist-text-secondary-color": "#8888aa",
+                    "roomlist-highlights-color": "#22223a",
+                    "roomlist-separator-color": "#2a2a4a",
+                    "timeline-background-color": "#1a1a30",
+                    "timeline-text-color": "#e0e0ee",
+                    "timeline-text-secondary-color": "#8888aa",
+                    "timeline-highlights-color": "#22224a"
+                }
+            }
+        ],
+        "default_theme": "custom-Dark Pattern"
+    }
+}
